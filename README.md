@@ -8,12 +8,6 @@ The project demonstrates core data analytics workflows including data cleaning, 
 
 ---
 
-## 🔹 Domain
-
-Marketing Analytics / Digital Marketing / Campaign Performance Analysis
-
----
-
 ## 🔹 Business Problem
 
 Marketing teams require a structured approach to monitor campaign performance, evaluate audience engagement, and improve conversion rates. Without proper analytics, it is difficult to identify high-performing campaigns and optimize marketing spend.
