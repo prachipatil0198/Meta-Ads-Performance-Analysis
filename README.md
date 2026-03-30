@@ -80,9 +80,3 @@ Marketing Analytics, Funnel Analysis, Campaign Performance Analysis, Data Analys
 * Developed KPI measures using DAX
 * Translated business requirements into analytical insights
 * Gained domain expertise in digital marketing analytics
-
----
-
-## 🔹 Project Link
-
-👉 GitHub Repository: [Add your link]
